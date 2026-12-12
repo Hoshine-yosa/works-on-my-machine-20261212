@@ -1,8 +1,9 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// The excuse, confessed plainly: my laptop had secret ingredients.
+// Revised: the confession now names what my machine has and the exact
+// double-click, person and hour it has never had to survive.
 const excuse =
-  "It works on my machine — production is missing my undocumented .env, my warm cache, and the 9:03 demo where the CEO only clicked once.";
+  "It works on my machine — mine has the undocumented .env, Tuesday's warm cache, and has never met the CEO double-clicking Pay at 9:03 like production just did.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", excuse, "utf8");
